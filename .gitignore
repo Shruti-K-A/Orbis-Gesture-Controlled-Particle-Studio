@@ -1,0 +1,11 @@
+venv/
+venv_old/
+__pycache__/
+*.pyc
+main_old.py
+main_v1.py
+main_v2.py
+particle-sphere.html
+.env
+.vscode/
+.idea/
