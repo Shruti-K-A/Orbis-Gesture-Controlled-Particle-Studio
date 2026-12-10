@@ -31,6 +31,12 @@ The particles transform into a DNA double helix with customizable strand colours
 
 ![DNA Mode](Dna.webp)
 
+## 🎥 Demo Video
+
+Watch Orbis in action, demonstrating real-time hand tracking, particle transformations, DNA visualization and interactive colour effects.
+
+[▶ Watch the Orbis Demo](Demovideo.mp4)
+
 ## Performance
 
 During testing on my laptop, Orbis achieved:
