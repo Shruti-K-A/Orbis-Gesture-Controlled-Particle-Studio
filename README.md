@@ -1,244 +1,149 @@
-\# 🪐 Orbis — Gesture-Controlled Particle Studio
+# 🪐 Orbis — Gesture-Controlled Particle Studio
 
+Orbis is an interactive 3D particle visualization project that lets users control digital particles using their hands, without touching a mouse or keyboard.
 
+I built this project to explore computer vision, mathematical modelling and human-computer interaction. What started as a simple particle sphere gradually evolved into a gesture-controlled visualization studio with customizable colours and DNA transformations.
 
-An interactive 3D particle visualization application that combines computer vision, mathematical modelling and real-time hand gesture recognition to create an immersive, touch-free experience.
+## ✨ Features
 
-
-
-\## 🌟 Features
-
-
-
-\- Real-time hand tracking using MediaPipe.
-
-\- Interactive visualization of 3,000 particles.
-
-\- Smooth transformation between Sphere and DNA structures.
-
-\- Independently customizable DNA strand colours.
-
-\- Gesture-controlled movement, rotation and scaling.
-
-\- Pinch-triggered particle explosion and reconstruction.
-
-\- Interactive colour picker and HEX colour input.
-
-\- Manual, Gesture and Rainbow colour modes.
-
-\- Optional webcam background.
-
-\- Multithreaded camera processing.
-
-\- Real-time FPS monitoring.
+- Real-time hand tracking
+- Interactive 3,000-particle visualization
+- Smooth transformation between Sphere and DNA
+- Customizable DNA strand colours
+- Hand-controlled movement, rotation and resizing
+- Particle explosion and automatic reconstruction
+- Manual, Gesture and Rainbow colour modes
+- Interactive colour picker
+- Optional webcam background
+- Real-time FPS monitoring
 
 ## 📸 Application Preview
 
-### Sphere Mode
-![Sphere Mode](assets/sphere.png)
+Screenshots of Orbis running in different visualization modes.
 
-### DNA Mode
-![DNA Mode](assets/dna.png)
+## 🎥 Demo
 
-### Rainbow Mode
-![Rainbow Mode](assets/rainbow.png)
+A demonstration of real-time gesture recognition, particle transformations and colour customization.
 
-## 🎥 Demo Video
-
-[Watch Orbis in action](assets/demo.mp4)
-
-
-\## 🛠️ Tech Stack
-
-
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
-
 |---|---|
-
-| Python | Core application development |
-
-| OpenCV | Real-time webcam processing |
-
-| MediaPipe | Hand landmark detection |
-
-| Pygame | Interactive graphics rendering |
-
-| NumPy | Mathematical modelling and particle transformations |
-
+| Python | Application development |
+| OpenCV | Webcam processing |
+| MediaPipe | Hand tracking |
+| Pygame | Graphics rendering |
+| NumPy | Particle calculations |
 | Threading | Concurrent camera processing |
 
+## How It Works
 
+The webcam captures hand movements, and MediaPipe identifies hand landmarks. These landmarks are used to recognize gestures and control the position, rotation and size of the particles.
 
-\## 🧠 System Architecture
+NumPy handles the mathematical transformations, while Pygame renders the particles on the screen.
 
+## Mathematical Concepts
 
+- Fibonacci sphere distribution
+- Parametric DNA double helix
+- 3D coordinate transformations
+- Perspective projection
+- Particle interpolation
+- Vectorized computation
 
-Webcam → OpenCV → MediaPipe Hand Tracking → Gesture Recognition → Particle Transformation → Pygame Rendering
+## 🚀 Getting Started
 
-
-
-The application captures hand movements through a webcam, extracts hand landmarks and translates gestures into real-time particle transformations.
-
-
-
-\## 📐 Mathematical Concepts
-
-
-
-\- Fibonacci sphere distribution
-
-\- Parametric DNA double helix
-
-\- 3D coordinate transformations
-
-\- Perspective projection
-
-\- Particle interpolation
-
-\- Vectorized numerical computation
-
-\- Particle motion and reconstruction
-
-
-
-\## 🚀 Installation
-
-
-
-\### 1. Clone the repository
-
-
+### Clone the repository
 
 ```bash
-
 git clone https://github.com/Shruti-K-A/Orbis-Gesture-Controlled-Particle-Studio.git
-
 cd Orbis-Gesture-Controlled-Particle-Studio
-
 ```
 
-
-
-\### 2. Create a virtual environment
-
-
+### Create a virtual environment
 
 ```bash
-
 python -m venv venv
-
 ```
 
+### Activate the environment (Windows)
 
-
-\### 3. Activate the virtual environment
-
-
-
-Windows:
-
-
-
-```bash
-
-venv\\Scripts\\activate
-
+```cmd
+venv\Scripts\activate
 ```
 
-
-
-\### 4. Install dependencies
-
-
+### Install dependencies
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
-\### 5. Run the application
-
-
+### Run Orbis
 
 ```bash
-
 python main.py
-
 ```
 
-
-
-\## 🎮 Controls
-
-
+## 🎮 Controls
 
 | Action | Control |
-
 |---|---|
-
-| Move and rotate particles | Hand movement |
-
-| Resize structure | Two-hand movement |
-
-| Particle explosion | Pinch, hold and release |
-
+| Move and rotate | Hand movement |
+| Resize | Two-hand movement |
+| Particle explosion | Pinch gesture |
 | Reconstruct particles | Automatic |
-
-| Change structure | Sphere / DNA buttons |
-
-| Customize colours | Colour picker |
-
-| Change DNA strand colour | Strand selection |
-
+| Switch structure | Sphere / DNA |
+| Change colours | Colour picker |
 | Rainbow effect | Rainbow mode |
-
-| Toggle camera background | B |
-
+| Toggle webcam background | B |
 | Reset | R |
-
 | Exit | Esc |
 
-
-
-\## 📁 Project Structure
-
-
+## 📁 Project Structure
 
 ```text
-
 Orbis/
-
 ├── main.py
-
-├── camera\_test.py
-
-├── hand\_tracking.py
-
+├── camera_test.py
+├── hand_tracking.py
 ├── particles.py
-
 ├── requirements.txt
-
 ├── .gitignore
-
 └── README.md
-
 ```
 
+## What I Learned
 
+Building Orbis helped me gain practical experience in:
 
-\## 💻 System Requirements
+- Real-time computer vision and gesture recognition
+- Mathematical modelling of 3D structures
+- Integrating multiple Python libraries
+- Optimizing real-time rendering
+- Debugging camera and dependency issues
+- Designing interactive user experiences
 
+## Future Improvements
 
+- More particle shapes
+- Gesture-based shape switching
+- Audio-reactive visualizations
+- GPU-accelerated rendering
 
-\- Python 3.10 recommended
+## System Requirements
 
-\- Functional webcam
+- Python 3.10 recommended
+- Functional webcam
+- Windows (tested platform)
 
-\- Display and keyboard
+## Developer
 
-\- Windows environment tested
+**Shruti K A**
 
+Electronics and Communication Engineering Student
+
+[GitHub Profile](https://github.com/Shruti-K-A)
+
+---
+
+Built out of curiosity, creativity and a desire to explore new ways of interacting with technology.
