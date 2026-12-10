@@ -21,21 +21,22 @@ I built this project to explore computer vision, mathematical modelling and huma
 
 ### Sphere Mode
 
-A 3D particle sphere that responds to real-time hand movements, allowing users to move, rotate and resize the structure.
+Real-time gesture-controlled 3D particle sphere.
 
-![Sphere Mode](Sphere.webp)
+![Sphere Mode](Sphere.png)
 
 ### DNA Mode
 
-The particles transform into a DNA double helix with customizable strand colours and gesture-controlled movement.
+Interactive DNA double helix with customizable colours.
 
-![DNA Mode](Dna.webp)
+![DNA Mode](Dna.png)
 
 ## 🎥 Demo Video
 
-Watch Orbis in action, demonstrating real-time hand tracking, particle transformations, DNA visualization and interactive colour effects.
+See Orbis in action, demonstrating hand tracking, particle transformations and colour effects.
 
-[▶ Watch the Orbis Demo](Demovideo.mp4)
+[Download and watch the demo](https://github.com/Shruti-K-A/Orbis-Gesture-Controlled-Particle-Studio/raw/main/Demovideo.mp4)
+
 
 ## Performance
 
