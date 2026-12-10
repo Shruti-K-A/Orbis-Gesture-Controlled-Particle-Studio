@@ -17,24 +17,31 @@ I built this project to explore computer vision, mathematical modelling and huma
 - Optional webcam background
 - Real-time FPS monitoring
 
-## 📸 Application Preview
+## Application Preview
 
-Screenshots of Orbis running in different visualization modes.
+### Sphere Mode
 
-## 🎥 Demo
+A 3D particle sphere that responds to real-time hand movements, allowing users to move, rotate and resize the structure.
 
-A demonstration of real-time gesture recognition, particle transformations and colour customization.
+![Sphere Mode](Sphere.webp)
 
-## 🛠️ Technologies Used
+### DNA Mode
 
-| Technology | Purpose |
-|---|---|
-| Python | Application development |
-| OpenCV | Webcam processing |
-| MediaPipe | Hand tracking |
-| Pygame | Graphics rendering |
-| NumPy | Particle calculations |
-| Threading | Concurrent camera processing |
+The particles transform into a DNA double helix with customizable strand colours and gesture-controlled movement.
+
+![DNA Mode](Dna.webp)
+
+## Performance
+
+During testing on my laptop, Orbis achieved:
+
+| Visualization | Particles | Observed FPS |
+|---|---:|---:|
+| Sphere | 3,000 | 43 |
+| DNA | 3,000 | 50 |
+
+Camera processing and particle rendering were optimized to improve the overall responsiveness of the application.
+
 
 ## How It Works
 
